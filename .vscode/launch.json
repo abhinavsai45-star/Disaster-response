@@ -1,0 +1,1 @@
+{"version":"0.2.0","configurations":[{"type":"java","name":"Swing desktop","request":"launch","mainClass":"org.disaster.Main"},{"type":"java","name":"Local web","request":"launch","mainClass":"org.disaster.Main","args":"--web"}]}

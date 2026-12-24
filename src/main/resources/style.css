@@ -1,0 +1,44 @@
+*{box-sizing:border-box}body{margin:0;background:#eef3f7;color:#173047;font:15px/1.5 "Segoe UI",system-ui,sans-serif}header{background:#122b42;color:#dce8f2;padding:19px 30px;display:flex;justify-content:space-between;gap:16px;align-items:center;border-bottom:4px solid #19a99b}.brand{font-weight:800;letter-spacing:.13em;color:#79ded1}.shell{display:grid;grid-template-columns:235px minmax(0,1fr);min-height:calc(100vh - 65px)}aside{background:#18374f;color:#fff;padding:24px 16px}aside .eyebrow{color:#86c9c5}.identity{font-weight:700;padding:0 10px}.identity small{display:block;color:#afc6d7;font-weight:400}nav{display:grid;gap:3px;margin:20px 0}nav a{color:#d3e2ed;text-decoration:none;padding:8px 12px;border-radius:7px}nav a:hover,nav a.selected{background:#276174;color:white}main{padding:32px;min-width:0;max-width:1500px}h1{font-size:clamp(28px,4vw,42px);line-height:1.15;margin:8px 0 22px;letter-spacing:-.035em}h2{margin:0 0 15px}.eyebrow{font-size:11px;font-weight:800;letter-spacing:.16em;color:#087d76}.muted,footer{color:#607587}.card{background:white;border:1px solid #d5e1e9;border-radius:12px;padding:20px;margin:14px 0;box-shadow:0 3px 10px #1c40500a}.tablewrap{overflow:auto}table{border-collapse:collapse;width:100%;font-size:14px}th,td{text-align:left;padding:11px 12px;border-bottom:1px solid #dce6ed;vertical-align:top}th{background:#e8f1f5;white-space:nowrap}td{min-width:85px}label{display:block;font-weight:600;margin:12px 0}input,select,textarea{display:block;width:100%;padding:10px;border:1px solid #b7cad6;border-radius:7px;background:#fff;color:#173047;font:inherit;margin-top:4px}button{border:0;border-radius:7px;background:#087e79;color:white;padding:10px 16px;font:inherit;font-weight:600;cursor:pointer;margin-top:8px}button:hover{background:#086b66}.secondary{background:#31546e}.landing{max-width:1050px;margin:auto}.hero{padding:34px 0 12px}.grid,.metrics{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:16px}.metrics .card{margin:0}.metrics strong,.metrics span{display:block}.metrics strong{font-size:34px;color:#087e79}.notice{background:#d6f2e7;padding:12px;border-radius:8px}.search{display:flex;align-items:center;gap:10px;max-width:620px}.search button{margin:0;white-space:nowrap}summary{cursor:pointer;font-weight:700}a{color:#087e79}footer{margin-top:30px;font-size:12px}.error{max-width:700px;margin:auto}@media(max-width:760px){.shell{grid-template-columns:1fr}nav{display:flex;flex-wrap:wrap}header span+span{display:none}main{padding:18px}}
+
+
+/* Dashboard palette */
+body:has(.shell){background:#f5f3fc;color:#29224c}
+body:has(.shell) header{background:#2b235b;color:#e6defa;border-bottom-color:#a58af0}
+body:has(.shell) header .brand{color:#d5c5ff}
+.shell aside{background:#352a70;color:#fff}
+.shell aside .eyebrow{color:#c6b4ff}
+.shell .identity small{color:#d1c7ef}
+.shell nav a{color:#e0d9f7}
+.shell nav a:hover,.shell nav a.selected{background:#5945a0;color:#fff}
+.shell .eyebrow{color:#6545b9}
+.shell .card{background:#fff;border-color:#ddd5f2;box-shadow:0 3px 12px #352a7010}
+.shell .metrics strong,.shell a{color:#6848be}
+.shell .metrics .card{border-top:4px solid #8769d7}
+.shell th{background:#eae4fa;color:#352a70}
+.shell td{border-color:#e6dff4}
+.shell button{background:#6848be;color:#fff}
+.shell button:hover{background:#52349e}
+.shell button.secondary{background:#514283}
+.shell input,.shell select,.shell textarea{border-color:#c8bce7;color:#29224c}
+.shell .notice{background:#e6defa;color:#352a70}
+
+
+/* Black dashboard typography on light surfaces */
+body:has(.shell), body:has(.shell) header, body:has(.shell) header .brand,
+.shell, .shell * {color:#000}
+body:has(.shell) header{background:#e1d8f9;border-bottom-color:#8769d7}
+.shell aside{background:#e1d8f9}
+.shell nav a{color:#000}
+.shell nav a:hover,.shell nav a.selected{background:#cbbcf4;color:#000}
+.shell button,.shell button.secondary{background:#d7c9f7;color:#000}
+.shell button:hover{background:#c5b3f0}
+.shell .metrics strong{color:#000}
+
+.shell .eyebrow,.shell aside .eyebrow,.shell .identity small,
+.shell th,.shell a,.shell .notice{color:#000}
+
+.password-field{display:flex;align-items:center;gap:8px}
+.password-field input{flex:1;min-width:0;margin:0}
+.password-field .password-toggle{margin:0;min-width:64px}
+.password-group{margin:12px 0}
+.password-group label{margin:0 0 4px}
