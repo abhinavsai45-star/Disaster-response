@@ -137,9 +137,9 @@ public final class Web {
     private String render(Session s,Map<String,String> q) throws Exception {
         Account a=s.account();
         StringBuilder b=new StringBuilder("<!doctype html><html lang=en><head><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Disaster Response</title><link rel=stylesheet href=/style.css></head><body>");
-        b.append("<header><span class=brand>◈ &nbsp; RESPONSE CENTER</span><span>Disaster Alert &amp; Emergency Response System</span></header>");
+        b.append("<header><span class=brand><span class=brand-mark aria-hidden=true>◈</span> RESPONSE CENTER</span><span>Disaster Alert &amp; Emergency Response System</span></header>");
         if(a==null) {
-            b.append("<main class=landing><section class=hero><div class=eyebrow>EMERGENCY OPERATIONS</div><h1>Disaster Alert &amp; Emergency Response</h1><p>Report incidents, view alerts and coordinate local response.</p><p class=muted>Simulation environment. For immediate danger, contact local emergency services.</p></section>");
+            b.append("<main class=landing><section class=hero><div class=eyebrow>EMERGENCY OPERATIONS</div><h1>Disaster Alert &amp; Emergency Response</h1><p>Report incidents, view alerts and coordinate local response.</p><p class=muted>Simulation environment. For immediate danger, contact local emergency services.</p><div class=feature-tags><span>Incident reporting</span><span>Emergency alerts</span><span>Shelter locator</span></div></section>");
             if(q.containsKey("registered")) b.append("<p class=notice>Registration complete. Please sign in.</p>");
             b.append("<div class=grid><section class=card><h2>Sign in</h2><form method=post action=/login>").append(hidden(s))
               .append("<label>Account type<select name=role><option>RESIDENT</option><option>ADMIN</option></select></label><label>Email<input name=email type=email required></label>"+passwordField("login-password","current-password","")+"<button>Sign in</button></form></section>");
